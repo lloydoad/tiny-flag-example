@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wikipedia Rabbithole</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Wikipedia Rabbithole</h1>
+        </header>
+
+        <div class="search-section">
+            <input
+                type="text"
+                id="articleInput"
+                placeholder="Enter Wikipedia article title (e.g., 'Quantum Physics')"
+                autocomplete="off"
+            />
+            <button id="generateBtn">Generate Panels</button>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Fetching article and generating panels...</p>
+        </div>
+
+        <div id="error" class="error hidden"></div>
+
+        <div id="panelsContainer" class="panels-container"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
